@@ -55,3 +55,68 @@ You can then get the full validation by making a GET request to the actual valid
 ```
 curl http://csvlint.io/validation/53566ef96373767abf010000.json
 ```
+
+```JSON
+{
+  "version": "0.1",
+  "licence": "http://opendatacommons.org/licenses/odbl/",
+  "validation": {
+    "url": "http://csvlint.io/validation/53566ef96373767abf010000",
+    "source": "http://theodi.github.io/hot-drinks/hot-drinks.csv",
+    "state": "invalid",
+    "errors": [
+      {
+        "type": "undeclared_header",
+        "category": "structure",
+        "row": null,
+        "col": null
+      }
+    ],
+    "warnings": [
+      {
+        "type": "header_name",
+        "category": "schema",
+        "row": null,
+        "col": 1
+      },
+      {
+        "type": "header_name",
+        "category": "schema",
+        "row": null,
+        "col": 2
+      },
+      {
+        "type": "header_name",
+        "category": "schema",
+        "row": null,
+        "col": 3
+      },
+      {
+        "type": "header_name",
+        "category": "schema",
+        "row": null,
+        "col": 4
+      }
+    ],
+    "info": [
+      {
+        "type": "assumed_header",
+        "category": "structure",
+        "row": null,
+        "col": null
+      },
+      {
+        "type": "nonrfc_line_breaks",
+        "category": "structure",
+        "row": null,
+        "col": null
+      }
+    ],
+    "standardisedCSV": "http://csvlint.io/validation/53566ef96373767abf010000.csv",
+    "badges": {
+      "svg": "http://csvlint.io/validation/53566ef96373767abf010000.svg",
+      "png": "http://csvlint.io/validation/53566ef96373767abf010000.png"
+    }
+  }
+}
+```

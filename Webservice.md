@@ -1,4 +1,4 @@
-CSVlint has webservice functionality, but it's undocumented, and probably not ready for primetime. It may also change in future. 
+CSVlint has webservice functionality, but it's undocumented, and probably not ready for primetime. As a result, this may change in future. 
 
 Currently you POST a validation like so:
 

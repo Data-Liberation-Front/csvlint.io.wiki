@@ -1,23 +1,23 @@
 __TOC__
 
-# Purpose: 
+## Purpose: 
 `keep track of overall awareness of, and causes of confusions (or unclear code) within CSVlint`  
 `anything that would exceed length for a comment line should be stored in here`
 
-## User Story / Sequence Evaluations
+### User Story / Sequence Evaluations
 
 Data uploaded to the tool is deemed to be “pre-publication” so the validation reports are not logged. This allows publishers to validate and improve their data files before making them public.  
 All other data is deemed to be public and validation reports are added to the list of recent validations. This provides a feedback loop to help highlight common errors. [src]
 
 Having used the app I would say the above distinction is not very apparent in using the app
 
-# Code Comprehension
+## Code Comprehension
 
-## Overall
+### Overall
 
 Package, Validation and Summary models all persist their data via the $object.create method (i.e. initialise and save in one go)
 
-## Current Data Persistence Assumptions
+### Current Data Persistence Assumptions
 
 Commits of note
 
@@ -30,24 +30,26 @@ Mongo GridFS -
 ^~> useful for describing some assumptions as to why GridFS is desirable
 
 gem currently used by app = https://github.com/ahoward/mongoid-grid_fs 
-Package Model
+
+
+####Package Model
 
 Package contains many validations, and validations and schemas are interlinked. Package is the superior thing
 
 Quite confusing initially tracking back to how errors/warnings/info messages were created. Tracked it down to build_errors/build_warnings etc. in /lib/csvlint/error_collector.rb in csvlint.rb.
 
-## Validation Model
+#### Validation Model
 unpacking the Validation model
 
 Validation model contains some confusing replication of the method name validate
 
 self.validate = appears to create a Validator object using the CSVlint gem. This object appears to remain as a private object to this class - i.e. it cannot be accessed of manipulated by any class external to Validation class.
 
-## Summary Model
+#### Summary Model
 
 Responsible for the itemising of entries at http://csvlint.io/validation
 
-# Unknowns
+## Unknowns
 
 What the purpose of delay functions are
 e.g. @package.delay.create_package

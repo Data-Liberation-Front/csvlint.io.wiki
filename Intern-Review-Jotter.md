@@ -1,12 +1,12 @@
 __TOC__
 
 # Purpose: 
-`keep track of overall awareness of, and causes of confusions (or unclear code) within CSVlint`
+`keep track of overall awareness of, and causes of confusions (or unclear code) within CSVlint`  
 `anything that would exceed length for a comment line should be stored in here`
 
 ## User Story / Sequence Evaluations
 
-Data uploaded to the tool is deemed to be “pre-publication” so the validation reports are not logged. This allows publishers to validate and improve their data files before making them public.
+Data uploaded to the tool is deemed to be “pre-publication” so the validation reports are not logged. This allows publishers to validate and improve their data files before making them public.  
 All other data is deemed to be public and validation reports are added to the list of recent validations. This provides a feedback loop to help highlight common errors. [src]
 
 Having used the app I would say the above distinction is not very apparent in using the app

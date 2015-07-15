@@ -6,10 +6,15 @@ __TOC__
 
 ### User Story / Sequence Evaluations
 
-Data uploaded to the tool is deemed to be “pre-publication” so the validation reports are not logged. This allows publishers to validate and improve their data files before making them public.  
-All other data is deemed to be public and validation reports are added to the list of recent validations. This provides a feedback loop to help highlight common errors. [src]
+suggested documentation improvements listed in actions
 
-Having used the app I would say the above distinction is not very apparent in using the app
+_Data uploaded to the tool is deemed to be “pre-publication” so the validation reports are not logged. This allows publishers to validate and improve their data files before making them public.  _
+_All other data is deemed to be public and validation reports are added to the list of recent validations. This provides a feedback loop to help highlight common errors. [src]_
+
+Having used the app I would say the above distinction is not very apparent in using the app  
+**Action** - make this more obvious
+
+**Action** explain more thoroughly what revalidating the schema with an additional dialect accomplishes
 
 ## Code Comprehension
 

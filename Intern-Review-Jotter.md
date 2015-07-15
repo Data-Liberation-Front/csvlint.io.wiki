@@ -19,6 +19,16 @@ Package, Validation and Summary models all persist their data via the $object.cr
 
 ### Current Data Persistence Assumptions
 
+the method validation->csv appears to be only invoked by
+```ruby
+  Scenario: Upload a file for validation
+    When I go to the homepage
+    And I attach the file "csvs/valid.csv" to the "file" field
+    And I press "Validate"
+    Then I should see a page of validation results
+    And my file should be persisted in the database
+    And my file should be saved in the database
+```
 **Commits of note**
 
 https://github.com/theodi/csvlint/commit/4c3f6f5c643c31c22ff8c4bded34f545de142159 

@@ -19,6 +19,18 @@ Package, Validation and Summary models all persist their data via the $object.cr
 
 ### Current Data Persistence Assumptions
 
+WRT - [463](https://github.com/theodi/shared/issues/463)
+
+Suspected Cause of CSV congestion - a quick way of storing file to "allow publishers to validate and improve their data files before making them public"  
+Stuart confirms there is no need for saving of CSV  
+
+- [x] Completed task
+- [ ] Isolate existing specs and scenarios describing the behaviour which new data persistence solution must address
+- [ ] Incomplete task
+- [ ] Incomplete task
+- [ ] Incomplete task
+- [ ] Incomplete task
+
 the method validation->csv appears to be only invoked by
 ```ruby
   Scenario: Upload a file for validation

@@ -1,5 +1,4 @@
-##### Table of Contents  
-[Headers](#headers)  
+__TOC__
 
 # Purpose: 
 `keep track of overall awareness of, and causes of confusions (or unclear code) within CSVlint`

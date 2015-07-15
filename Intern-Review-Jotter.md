@@ -56,6 +56,12 @@ Responsible for the itemising of entries at http://csvlint.io/validation
 What the purpose of delay functions are
 e.g. @package.delay.create_package
 
-suspect that the above is tied into performance issues
+`// suspect that the above is tied into performance issues
+
+what is going on in method validation>check_validation
+```ruby
+RestClient.head(url, if_modified_since: updated_at.rfc2822 ) if updated_at
+        update_validation(validator.dialect) if updated_at <= 2.hours.ago
+```
 
 Purpose of empty badge method in app/models/validation.rb

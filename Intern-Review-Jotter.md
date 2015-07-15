@@ -57,19 +57,3 @@ e.g. @package.delay.create_package
 suspect that the above is tied into performance issues
 
 Purpose of empty badge method in app/models/validation.rb
-
-
-input 	references
-@user_name 	specific user  
-@group_name 	specific group  
-@all 	entire team  
-#123 	issue  
-!123 	merge request  
-$123 	snippet  
-~123 	label by ID  
-~bug 	one-word label by name  
-~"feature request" 	multi-word label by name  
-theodi/csvlint@4c3f6f5c643c31c22ff8c4bded34f545de142159 	specific commit  
-9ba12248...b19a04f5 	commit range comparison  
-[README](doc/README) 	repository file references  
-@bcouston @quadrophobiac @floppy  

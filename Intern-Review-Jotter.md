@@ -1,6 +1,6 @@
 __TOC__
 
-### Purpose: 
+# Purpose: 
 `keep track of overall awareness of, and causes of confusions (or unclear code) within CSVlint`
 `anything that would exceed length for a comment line should be stored in here`
 

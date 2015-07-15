@@ -35,7 +35,14 @@ rails tests empty the 'test' mongoDB after (or subsequent to) each test run, the
 - [ ] Incomplete task
 - [ ] Incomplete task
 
-the method validation->csv appears to be only invoked by
+the method validation->csv appears to be only invoked rarely (see coveralls)
+
+trace  
+`ValidationController.update
+`^~> Validation.update_validation(dialect#Hash)
+`~~~~^~> Validation.csv
+
+Cucumber Scenario  
 ```ruby
   Scenario: Upload a file for validation
     When I go to the homepage

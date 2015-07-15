@@ -69,7 +69,7 @@ $123 	snippet
 ~123 	label by ID  
 ~bug 	one-word label by name  
 ~"feature request" 	multi-word label by name  
-4c3f6f5c643c31c22ff8c4bded34f545de142159 	specific commit  
+theodi/csvlint@4c3f6f5c643c31c22ff8c4bded34f545de142159 	specific commit  
 9ba12248...b19a04f5 	commit range comparison  
 [README](doc/README) 	repository file references  
 @bcouston @quadrophobiac @floppy  

@@ -26,7 +26,7 @@ Stuart confirms there is no need for saving of CSV
 
 **Note regarding testing/byebug**
 
-rails tests empty the 'test' mongoDB after (or subsequent to) each test run, therefore testing the 'revalidation' is perhaps best done by hand
+rails tests empty the 'test' mongoDB after (or subsequent to) each test run, therefore testing the 'revalidation' is perhaps best done by hand (using revalidate.csv)
 
 - [x] Completed task
 - [ ] Isolate existing specs and scenarios describing the behaviour which new data persistence solution must address
@@ -38,9 +38,9 @@ rails tests empty the 'test' mongoDB after (or subsequent to) each test run, the
 the method validation->csv appears to be only invoked rarely (see coveralls)
 
 trace  
-`ValidationController.update  
-`^~> Validation.update_validation(dialect#Hash)  
-`~~~~^~> Validation.csv  
+`ValidationController.update  `
+`^~> Validation.update_validation(dialect#Hash)  `
+`~~~~^~> Validation.csv`  
 
 Cucumber Scenario  
 ```ruby

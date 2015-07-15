@@ -24,6 +24,10 @@ WRT - [463](https://github.com/theodi/shared/issues/463)
 Suspected Cause of CSV congestion - a quick way of storing file to "allow publishers to validate and improve their data files before making them public"  
 Stuart confirms there is no need for saving of CSV  
 
+**Note regarding testing/byebug**
+
+rails tests empty the 'test' mongoDB after (or subsequent to) each test run, therefore testing the 'revalidation' is perhaps best done by hand
+
 - [x] Completed task
 - [ ] Isolate existing specs and scenarios describing the behaviour which new data persistence solution must address
 - [ ] Incomplete task

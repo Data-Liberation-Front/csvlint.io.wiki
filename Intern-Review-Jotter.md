@@ -58,4 +58,4 @@ suspect that the above is tied into performance issues
 
 Purpose of empty badge method in app/models/validation.rb
 
-@bcouston @quadrophobiac
+@bcouston @quadrophobiac @floppy

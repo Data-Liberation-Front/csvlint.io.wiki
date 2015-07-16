@@ -14,7 +14,7 @@ _All other data is deemed to be public and validation reports are added to the l
 Having used the app I would say the above distinction is not very apparent in using the app  
 **Action** - make this more obvious
 
-**Action** explain more thoroughly what revalidating the schema with an additional dialect accomplishes
+**Action** explain more thoroughly what revalidating the CSV with an additional dialect accomplishes
 
 ## Code Comprehension
 

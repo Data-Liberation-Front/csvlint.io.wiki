@@ -35,8 +35,8 @@ rails tests empty the 'test' mongoDB after (or subsequent to) each test run, the
 
 - [x] Completed task
 - [ ] Isolate existing specs and scenarios describing the behaviour which new data persistence solution must address
-- [ ] Incomplete task
-- [ ] Incomplete task
+- [ ] Remove GridFS, substitute in tempfile or similar [BC]
+- [ ] Fix the revalidation error [SF]
 - [ ] Incomplete task
 - [ ] Incomplete task
 

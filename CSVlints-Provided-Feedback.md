@@ -38,13 +38,13 @@ this is repetition of csvlint.rb README, with strikethroughs on the errors that 
 The following types of error can be reported:
 
 ~~* `:wrong_content_type` -- content type is not `text/csv`~~
-* `:ragged_rows` -- row has a different number of columns (than the first row in the file) *MAYBE VIA HEADER ROW?*
+* `:ragged_rows` -- row has a different number of columns (than the first row in the file) **MAYBE VIA HEADER ROW?**
 * `:blank_rows` -- completely empty row, e.g. blank line or a line where all column values are empty
-* `:invalid_encoding` -- encoding error when parsing row, e.g. because of invalid characters *MAYBE?*
+* `:invalid_encoding` -- encoding error when parsing row, e.g. because of invalid characters **MAYBE?**
 ~~
-* `:not_found` -- HTTP 404 error when retrieving the data~~ Fatal Error not worth triggering dialect
-* `:stray_quote` -- missing or stray quote *MAYBE?*
-* `:unclosed_quote` -- unclosed quoted field *MAYBE?*
+* `:not_found` -- HTTP 404 error when retrieving the data~~ **Fatal Error** not worth triggering dialect
+* `:stray_quote` -- missing or stray quote **MAYBE?**
+* `:unclosed_quote` -- unclosed quoted field **MAYBE?**
 ~~* `:whitespace` -- a quoted column has leading or trailing whitespace~~
 * `:line_breaks` -- line breaks were inconsistent or incorrectly specified
 * `:undeclared_header` -- if there is no machine-readable description of whether a header is present (e.g. in a dialect or `Content-Type` header)
@@ -53,10 +53,10 @@ The following types of error can be reported:
 
 The following types of warning can be reported:
 
-~~* `:no_encoding` -- the `Content-Type` header returned in the HTTP request does not have a `charset` parameter~~ FATAL - server side problem  
+~~* `:no_encoding` -- the `Content-Type` header returned in the HTTP request does not have a `charset` parameter~~ **FATAL - server side problem**  
 ~~* `:encoding` -- the character set is not UTF-8~~  
 ~~* `:no_content_type` -- file is being served without a `Content-Type` header~~  
-~~* `:excel` -- no `Content-Type` header and the file extension is `.xls`~~  
+~~* `:excel` -- no `Content-Type` header and the file extension is `.xls`~~  **should be fatal error**
 * `:check_options` -- CSV file appears to contain only a single column  
 ~~* `:inconsistent_values` -- inconsistent values in the same column. Reported if <90% of values seem to have same data type (either numeric or alphanumeric including punctuation)~~  
 ~~* `:empty_column_name` -- a column in the CSV header has an empty name~~  
@@ -64,3 +64,11 @@ The following types of warning can be reported:
 * `:title_row` -- if there appears to be a title field in the first row of the CSV  
 
 Only a subset of the above warnings and errors are applicable to uploaded files
+`:title_row`  
+`:check_options`  
+`:excel`  
+`:undeclared_header`  
+`:line_breaks`  
+`:unclosed_quote`  
+`:invalid_encoding`  
+`:blank_rows`  

@@ -64,13 +64,17 @@ The following types of warning can be reported:
 * `:title_row` -- if there appears to be a title field in the first row of the CSV  
 
 Only a subset of the above warnings and errors are applicable to uploaded files
+
+
+
 | error type | csvlint.rb scenario |
-------------- | -------------
-|`:title_row`| .rb  |
+| ------------- | ------------- |
+|`:title_row`| features/validation_warnings.feature:69  |
 |`:check_options`  | .rb |
 |`:excel`  | .rb |
 |`:undeclared_header`  | .rb |
-|`:line_breaks`  | .rb |
-|`:unclosed_quote`  | .rb |
-|`:invalid_encoding`  | .rb |
-|`:blank_rows`  | .rb |
+|`:nonrfc_line_breaks`  | features/validation_info.feature:3  features/validation_info.feature:11  features/validation_info.feature:19  |
+|`:line_breaks`  | features/validation_errors. feature:138 .feature:146 .feature:154 |
+|`:unclosed_quote`  | validation_errors.feature:17 |
+|`:invalid_encoding`  | features/validation_errors. feature:87 feature:102  |
+|`:blank_rows`  | features/validation_errors .feature:43 .feature:58 .feature:73 |

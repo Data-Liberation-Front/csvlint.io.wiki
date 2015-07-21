@@ -1,3 +1,14 @@
+In a ticket Sumica asked for the following: 'a guide on how to publish open data at the ODI'
+
+There is a need for a technical guidance on publishing the data, including:
+
+    using GitHub for hosting the data
+    using CSVLint to ensure that the CSV file is clean
+    get Open Data Certificate as part of the publishing process
+
+
+This page of rough notes takes 'using CSVLint to ensure that the CSV file is clean' as its aim and explores how the errors and warnings reported in the current dialect check loop could be improved
+
 || Errors  | Warnings | Messages |
 | ------------- | ------------- | ------------- |-----|
 | Structure  |   |   |   |

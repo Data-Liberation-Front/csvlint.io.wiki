@@ -53,14 +53,14 @@ The following types of error can be reported:
 
 The following types of warning can be reported:
 
-~~* `:no_encoding` -- the `Content-Type` header returned in the HTTP request does not have a `charset` parameter~~ FATAL - server side problem
+~~* `:no_encoding` -- the `Content-Type` header returned in the HTTP request does not have a `charset` parameter~~ FATAL - server side problem  
 ~~* `:encoding` -- the character set is not UTF-8~~  
 ~~* `:no_content_type` -- file is being served without a `Content-Type` header~~  
-~~* `:excel` -- no `Content-Type` header and the file extension is `.xls`~~
-* `:check_options` -- CSV file appears to contain only a single column
+~~* `:excel` -- no `Content-Type` header and the file extension is `.xls`~~  
+* `:check_options` -- CSV file appears to contain only a single column  
 ~~* `:inconsistent_values` -- inconsistent values in the same column. Reported if <90% of values seem to have same data type (either numeric or alphanumeric including punctuation)~~  
 ~~* `:empty_column_name` -- a column in the CSV header has an empty name~~  
 ~~* `:duplicate_column_name` -- a column in the CSV header has a duplicate name~~  
-* `:title_row` -- if there appears to be a title field in the first row of the CSV
+* `:title_row` -- if there appears to be a title field in the first row of the CSV  
 
 Only a subset of the above warnings and errors are applicable to uploaded files

@@ -22,6 +22,8 @@ Need a list of the structure Errors warnings that dialect can FIX!
 Currently the dialect validation loop is triggered ONLY WHEN
 ```ruby
 if @result.warnings.select { |warning| warning.type == :check_options }.any?
+  
+within views>show.html.erb
 ```
 
 ## Error Reporting

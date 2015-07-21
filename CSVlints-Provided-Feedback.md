@@ -41,7 +41,8 @@ The following types of error can be reported:
 * `:ragged_rows` -- row has a different number of columns (than the first row in the file) *MAYBE VIA HEADER ROW?*
 * `:blank_rows` -- completely empty row, e.g. blank line or a line where all column values are empty
 * `:invalid_encoding` -- encoding error when parsing row, e.g. because of invalid characters *MAYBE?*
-~~* `:not_found` -- HTTP 404 error when retrieving the data~~ Fatal Error not worth triggering dialect
+~~
+* `:not_found` -- HTTP 404 error when retrieving the data~~ Fatal Error not worth triggering dialect
 * `:stray_quote` -- missing or stray quote *MAYBE?*
 * `:unclosed_quote` -- unclosed quoted field *MAYBE?*
 ~~* `:whitespace` -- a quoted column has leading or trailing whitespace~~

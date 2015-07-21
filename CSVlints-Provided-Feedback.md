@@ -7,7 +7,10 @@ There is a need for a technical guidance on publishing the data, including:
     get Open Data Certificate as part of the publishing process
 
 
-This page of rough notes takes 'using CSVLint to ensure that the CSV file is clean' as its aim and explores how the errors and warnings reported in the current dialect check loop could be improved
+This page of rough notes takes 'using CSVLint to ensure that the CSV file is clean' as its aim and explores how the errors and warnings reported in the current dialect check loop could be improved.
+
+The dialect check loop works for both hyperlink (URI) CSV files and for CSV files uploaded by a user
+
 
 || Errors  | Warnings | Messages |
 | ------------- | ------------- | ------------- |-----|
@@ -58,3 +61,5 @@ The following types of warning can be reported:
 ~~* `:empty_column_name` -- a column in the CSV header has an empty name~~  
 ~~* `:duplicate_column_name` -- a column in the CSV header has a duplicate name~~  
 * `:title_row` -- if there appears to be a title field in the first row of the CSV
+
+Only a subset of the above warnings and errors are applicable to uploaded files

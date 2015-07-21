@@ -65,6 +65,7 @@ The following types of warning can be reported:
 
 Only a subset of the above warnings and errors are applicable to uploaded files
 | error type | csvlint.rb scenario |
+------------- | -------------
 |`:title_row`| .rb  |
 |`:check_options`  | .rb |
 |`:excel`  | .rb |

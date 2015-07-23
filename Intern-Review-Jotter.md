@@ -103,3 +103,42 @@ RestClient.head(url, if_modified_since: updated_at.rfc2822 ) if updated_at
 ```
 
 Purpose of empty badge method in app/models/validation.rb
+
+###Marshal(l)ing
+
+>a lazy way of storing the validation result returned by csvlint.rb. I can't see any reason why we can't be a bit smarter and save the results as, say an embedded Mongo object.
+
+```ruby 
+#operational code
+app/controllers/package_controller.rb:47:    @dataset = Marshal.load(@package.dataset) rescue nil
+app/controllers/validation_controller.rb:47:      data = Marshal.load(validation.result).data
+app/models/package.rb:26:      :dataset => Marshal.dump(dataset),
+app/models/validation.rb:56:      :result => Marshal.dump(validator).force_encoding("UTF-8")
+app/models/validation.rb:167:    Marshal.load(self.result)
+###tests
+####spec
+spec/controllers/package_controller_spec.rb:170:      validation = Marshal.load(Validation.first.result)
+spec/controllers/package_controller_spec.rb:179:      validation = Marshal.load(Validation.first.result)
+spec/controllers/package_controller_spec.rb:188:      validation = Marshal.load(Validation.first.result)
+spec/controllers/validation_controller_spec.rb:29:       validator = Marshal.load Validation.first.result
+spec/models/package_spec.rb:56:        result = Marshal.load validation.result
+spec/models/package_spec.rb:95:        result = Marshal.load validation.result
+spec/models/package_spec.rb:113:      package_dataset = Marshal.load(package.dataset)
+spec/models/package_spec.rb:143:      result = Marshal.load package.validations.first.result
+spec/models/package_spec.rb:214:      package_dataset = Marshal.load(package.dataset)
+```
+```:result => Marshal.dump(validator).force_encoding("UTF-8")``` is the code which takes the returned value of ```Csvlint::Validator.new()```
+
+```
+csvlint.rb
+^~> initialise (builds multiple instance variables)
+ ^~> validate
+   ^~> parse_csv; validate_metadata
+```
+the attributes / methods accessible on a ```Csvlint::Validator``` are
+
+@formats
+
+
+
+app/models/validation.rb:    Marshal.load(self.result)

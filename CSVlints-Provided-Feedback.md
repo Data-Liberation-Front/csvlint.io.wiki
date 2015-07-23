@@ -13,6 +13,8 @@ At present the CSVlint FAQ/help states the following:
 
 >That won't fix all the problems: we won't delete empty lines or try to fix up values that are in the >wrong format. We can't change the way your server provides CSV either, so you'll still be warned if >it's not using the right Content-Type header.
 
+SF feels that the 'dialect check' is nomenclature that might be offputting for the lay user
+
 The dialect check loop works for both hyperlink (URI) CSV files and for CSV files uploaded by a user
 
 

@@ -2,7 +2,7 @@ Comparing CSV Lint to the recently launched (05 March 2015) OKFN Goodtables vali
 
 Cliff Note Comparison
 
-the biggest distinguishing factor is that CSVlint validates and keeps track of validations to ensure that the URL remains valid, and the badges certification is also a unique selling point.
+the biggest distinguishing factor is that CSVlint validates and keeps track of validations to ensure that the URL and associated CSV data remains valid, and the badges certification is also a unique selling point.
 
 Good Tables aims at being part of 'a larger ETL pipeline'
 

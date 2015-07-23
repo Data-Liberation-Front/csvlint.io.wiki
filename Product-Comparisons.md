@@ -8,7 +8,7 @@ Good Tables aims at being part of 'a larger ETL pipeline'
 
 ###GoodTables
 
->"That’s where Good Tables comes in: it checks your data for you, giving you quick and simple feedback >on where your tabular data may not yet be quite perfect."
+>"That’s where Good Tables comes in: it checks your data for you, giving you quick and simple feedback on where your tabular data may not yet be quite perfect."
 
 http://okfnlabs.org/blog/2015/02/20/introducing-goodtables.html
 

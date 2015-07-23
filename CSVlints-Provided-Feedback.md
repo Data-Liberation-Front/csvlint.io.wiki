@@ -76,9 +76,9 @@ Only a subset of the above warnings and errors are applicable to uploaded files
 | error type | csvlint.rb scenario |
 | ------------- | ------------- |
 |`:title_row`| features/validation_warnings.feature:69  |
-|`:check_options`  | .rb |
-|`:excel`  | .rb |
-|`:undeclared_header`  | .rb |
+|`:check_options`  | features/csv_options.feature:141 |
+|`:excel`  | `uncatered to` |
+|`:undeclared_header`  | `uncatered to` |
 |`:nonrfc_line_breaks`  | features/validation_info.feature:3  features/validation_info.feature:11  features/validation_info.feature:19  |
 |`:line_breaks`  | features/validation_errors. feature:138 .feature:146 .feature:154 |
 |`:unclosed_quote`  | validation_errors.feature:17 |

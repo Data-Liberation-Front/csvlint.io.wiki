@@ -128,11 +128,15 @@ spec/models/package_spec.rb:143:      result = Marshal.load package.validations.
 spec/models/package_spec.rb:214:      package_dataset = Marshal.load(package.dataset)
 ```
 
-```validation_controller.rb:47:      data = Marshal.load(validation.result).data```
-
 ```:result => Marshal.dump(validator).force_encoding("UTF-8")```   
+
+is the code which takes the returned value of ```Csvlint::Validator.new()```
+this assignment is invoked in the sequence
+
+create_validation > validate (assigns ```Validation.validate``` to variable ```validation``` and calls mongoid function ```update_attributes``` with validation as arg.
+
+
 ```app/models/package.rb:26:      :dataset => Marshal.dump(dataset)```
-are the code which takes the returned value of ```Csvlint::Validator.new()```
 
 ```
 csvlint.rb
@@ -140,9 +144,10 @@ csvlint.rb
  ^~> validate
    ^~> parse_csv; validate_metadata
 ```
-the attributes / methods accessible on a ```Csvlint::Validator``` are
+validator when serialised to string via Marshal has 22 variables  
+only 9 variables are made readable by attribute reader  
+so how is that data serialised? suspect that marshal returns results of methods
 
-@formats
 
 
 

@@ -9,6 +9,10 @@ There is a need for a technical guidance on publishing the data, including:
 
 This page of rough notes takes 'using CSVLint to ensure that the CSV file is clean' as its aim and explores how the errors and warnings reported in the current dialect check loop could be improved.
 
+At present the CSVlint FAQ/help states the following:
+
+>That won't fix all the problems: we won't delete empty lines or try to fix up values that are in the >wrong format. We can't change the way your server provides CSV either, so you'll still be warned if >it's not using the right Content-Type header.
+
 The dialect check loop works for both hyperlink (URI) CSV files and for CSV files uploaded by a user
 
 

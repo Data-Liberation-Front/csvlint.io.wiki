@@ -4,7 +4,7 @@ Cliff Note Comparison
 
 the biggest distinguishing factor is that CSVlint validates and keeps track of validations to ensure that the URL and associated CSV data remains valid, and the badges certification is also a unique selling point.
 
-Good Tables aims at being part of 'a larger ETL pipeline'
+Good Tables aims at being part of 'a larger ETL pipeline', something CSVlint may now have in common with it depending on outcome of something something grafter
 
 ###GoodTables
 
